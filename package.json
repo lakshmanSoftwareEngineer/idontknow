@@ -1,0 +1,9 @@
+{
+  "scripts": {
+    "start": "n8n"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "n8n": "^2.6.3"
+  }
+}
